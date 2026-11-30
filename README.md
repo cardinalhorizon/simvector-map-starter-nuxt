@@ -63,3 +63,7 @@ nuxt.config.ts                 runtimeConfig holds the key (server-only).
 The pattern is framework-independent: a server route exchanges the key for a JWT,
 the browser registers `@simvector/maplibre-protocol` with a `getToken` that calls that route,
 and the style uses `simvector://` tile URLs. See the [Quick Start](https://docs.simvector.net/anav/tiles/quick-start).
+
+## License
+
+[MIT](./LICENSE). The SimVector API and tile data are governed by your SimVector subscription terms, not this license.
