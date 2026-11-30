@@ -24,6 +24,13 @@ Read `README.md` for the structure and the reasons behind each choice.
 | Change the initial view | props on `<SimVectorMap>` in `app/app.vue` |
 | Protect the token route | `server/api/simvector/token.get.ts` |
 
+## UI libraries
+
+The starter ships without one on purpose. If the user wants a UI library, prefer
+**Nuxt UI** (`@nuxt/ui`), since it matches the rest of the SimVector stack. Add it
+as a Nuxt module in `nuxt.config.ts`, keep the map component unchanged, and do not
+move any API key handling into `app/`.
+
 ## Docs
 
 - Tiles: https://docs.simvector.net/anav/tiles/
