@@ -1,0 +1,8 @@
+# Keeps pnpm treating this folder as the project root. If you copy the starter
+# into a project that already has a workspace, delete this file and merge allowBuilds.
+packages: []
+
+# pnpm 10+ blocks dependency build scripts until reviewed. esbuild ships its
+# binary as an optional dependency, so its install script isn't needed.
+allowBuilds:
+  esbuild: false
